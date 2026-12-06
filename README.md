@@ -60,6 +60,16 @@ NOTICE.md               Third-party notices
 
 The UI is Laurel-only. On disk, each **provider** has `provider.json` and one or more **packs** (for example `default`, later `filled` / `outline`). If no pack is named, `default` is used. Laurel currently ships only `providers/laurel/packs/default/`. Extra providers or packs are not shown in the interface. See [`providers/README.md`](providers/README.md).
 
+## TODO
+
+- [ ] Optional HTTP API for catalog/search (needs an app server; nginx alone cannot do this)
+- [ ] Add [`llms.txt`](https://llmstxt.org/) so agents can discover the project
+- [x] Add my personal analytics to every page
+- [ ] Add other open-source icon packs/plugins (which i should probably mention/list here lmao)
+- [ ] Add light mode (unless this already exists)
+- [ ] Maybe add a favicon? idk im very lazy to design a logo right now for this temporary/draft project bro. if it works it works and dont touch it, am i right?
+- [ ] Add metadata and files needed for SEO, then submit it to Google so it will get indexed and findable online fr
+
 ## License
 
 - Explorer website code: MIT, Copyright (c) 2026 acdev - see [`LICENSE.txt`](LICENSE.txt)
