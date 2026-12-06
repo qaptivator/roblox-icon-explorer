@@ -1,6 +1,6 @@
 # Roblox Laurel Icons Explorer
 
-Independent, unofficial web explorer for **Laurel Icon Pack** — a Roblox Studio plugin by **CMan_real** with 3,700+ icons. Search by name or asset ID, inspect a preview, and copy `rbxassetid://…` for Studio.
+Independent, unofficial web explorer for **Laurel Icon Pack** - a Roblox Studio plugin by **CMan_real** with 3,700+ icons. Search by name or asset ID, inspect a preview, and copy `rbxassetid://…` for Studio.
 
 This is a static site. There is no build step.
 
@@ -62,5 +62,5 @@ The UI is Laurel-only. On disk, each **provider** has `provider.json` and one or
 
 ## License
 
-- Explorer website code: MIT, Copyright (c) 2026 acdev — see [`LICENSE.txt`](LICENSE.txt)
-- Icon artwork: Tabler Icons MIT, Copyright (c) 2020-2026 Paweł Kuna, via Laurel by CMan_real — see [`NOTICE.md`](NOTICE.md) and [legal.html](legal.html)
+- Explorer website code: MIT, Copyright (c) 2026 acdev - see [`LICENSE.txt`](LICENSE.txt)
+- Icon artwork: Tabler Icons MIT, Copyright (c) 2020-2026 Paweł Kuna, via Laurel by CMan_real - see [`NOTICE.md`](NOTICE.md) and [legal.html](legal.html)
