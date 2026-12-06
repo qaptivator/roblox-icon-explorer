@@ -1,0 +1,24 @@
+{
+  "id": "laurel",
+  "name": "Laurel",
+  "title": "Laurel Icon Pack",
+  "description": "Roblox Studio icon plugin by CMan_real. Fork of Tabler Icons.",
+  "defaultPack": "default",
+  "packs": {
+    "default": {
+      "label": "Default"
+    }
+  },
+  "links": {
+    "devforum": "https://devforum.roblox.com/t/laurel-icon-pack-plugin-3700-icons/3405133",
+    "creatorStore": "https://create.roblox.com/store/asset/99400092492583/",
+    "github": "https://github.com/CManReal/laurel",
+    "upstream": "https://github.com/tabler/tabler-icons"
+  },
+  "credits": {
+    "author": "CMan_real",
+    "authorGithub": "CManReal",
+    "artwork": "Tabler Icons by Paweł Kuna",
+    "artworkLicense": "MIT"
+  }
+}

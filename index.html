@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roblox Laurel Icons Explorer</title>
+    <meta
+      name="description"
+      content="Independent unofficial explorer for Laurel Icon Pack (a Tabler Icons fork) on Roblox. Not affiliated with Roblox Corporation or CMan_real."
+    />
+    <meta name="robots" content="index,follow" />
+    <link rel="stylesheet" href="assets/app.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <h1>Roblox Laurel Icons Explorer</h1>
+        <div class="header-right">
+          <div class="size-control">
+            <label for="size-mode">View</label>
+            <select id="size-mode">
+              <option value="normal">Normal</option>
+              <option value="large">Large</option>
+              <option value="compact">Compact</option>
+            </select>
+          </div>
+          <div class="hint">Click any card to copy <code>rbxassetid://&lt;id&gt;</code> &amp; inspect</div>
+        </div>
+      </header>
+
+      <p class="disclaimer">
+        Independent fan project. Not affiliated with, endorsed by, or sponsored by Roblox
+        Corporation or CMan_real. Icon designs and names are from
+        <a
+          href="https://devforum.roblox.com/t/laurel-icon-pack-plugin-3700-icons/3405133"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Laurel Icon Pack by CMan_real</a
+        >, a fork of MIT-licensed
+        <a href="https://github.com/tabler/tabler-icons" target="_blank" rel="noopener noreferrer"
+          >Tabler Icons</a
+        >.
+        <a href="legal.html">Full legal notices</a>.
+      </p>
+
+      <section class="inspector" id="inspector" aria-live="polite">
+        <div class="preview-box" id="insp-preview"></div>
+        <div class="insp-meta">
+          <div class="insp-title" id="insp-name"></div>
+          <div class="insp-sub" id="insp-id-line"></div>
+          <div class="insp-status" id="insp-status"></div>
+        </div>
+        <div class="insp-actions">
+          <button id="btn-rbx" type="button">Copy rbxassetid://</button>
+          <button id="btn-id" type="button">Copy Raw ID</button>
+          <button class="ghost" id="btn-close" type="button" title="Close inspector">✕</button>
+        </div>
+      </section>
+
+      <div class="search-row">
+        <input id="search" type="search" placeholder="Fuzzy search icon name or ID..." autofocus />
+        <button type="button" class="clear-btn" id="clear-search" title="Clear search" aria-label="Clear search">
+          ×
+        </button>
+      </div>
+      <div class="stats" id="stats"></div>
+      <main class="grid" id="grid"></main>
+
+      <footer class="site-footer">
+        <div class="footer-left">
+          Roblox Laurel Icons Explorer • © 2026 acdev<br />
+          <a href="legal.html">Legal &amp; licenses</a>
+        </div>
+        <div class="footer-right">
+          The icons displayed here are not created or owned by this site. This is an independent
+          explorer only. Credit for the original designs, names, and Roblox plugin goes to
+          <a
+            href="https://devforum.roblox.com/t/laurel-icon-pack-plugin-3700-icons/3405133"
+            target="_blank"
+            rel="noopener noreferrer"
+            >CMan_real (Laurel Icon Pack)</a
+          >
+          and, for the underlying MIT-licensed artwork,
+          <a href="https://github.com/tabler/tabler-icons" target="_blank" rel="noopener noreferrer"
+            >Paweł Kuna / Tabler Icons</a
+          >. Roblox is a trademark of Roblox Corporation.
+        </div>
+      </footer>
+    </div>
+    <script src="assets/app.js" defer></script>
+  </body>
+</html>

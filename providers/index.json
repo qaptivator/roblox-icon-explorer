@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "providers": [
+    {
+      "id": "laurel",
+      "name": "Laurel",
+      "defaultPack": "default"
+    }
+  ]
+}

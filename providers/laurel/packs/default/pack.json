@@ -1,0 +1,8 @@
+{
+  "id": "default",
+  "name": "Default",
+  "variant": "default",
+  "catalog": "catalog.json",
+  "mapping": "mapping.csv",
+  "icons": "icons/"
+}

@@ -1,0 +1,16 @@
+.git
+.gitignore
+.gitattributes
+.github
+.idea
+.vscode
+*.md
+!NOTICE.md
+.env
+.env.*
+.DS_Store
+Thumbs.db
+docker-compose.yml
+.prettierrc.json
+.prettierignore
+.editorconfig
