@@ -1,5 +1,6 @@
 const ACTIVE_PROVIDER = 'laurel';
 const ACTIVE_PACK = null;
+const INITIAL_RENDER = 20;
 const MAX_RENDER = 240;
 const SEARCH_DEBOUNCE_MS = 160;
 const STORAGE_KEY = 'laurel_icon_view_mode';
@@ -246,7 +247,7 @@ function render() {
   let matches;
 
   if (!q) {
-    matches = ICONS.slice(0, MAX_RENDER).map((item) => ({ item, score: 0 }));
+    matches = ICONS.slice(0, INITIAL_RENDER).map((item) => ({ item, score: 0 }));
     statsEl.textContent = `Showing ${matches.length} of ${ICONS.length} icons`;
   } else {
     matches = [];
